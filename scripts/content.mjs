@@ -10,7 +10,7 @@ export const BRAND = {
   address: "2140 W Evans Ave, Suite B, Denver, CO 80223",
   licenses: "CO Master Plumber #MP-0024189 · CO Mechanical #MC-0041822",
   yearsInBusiness: 18,
-  domainPlaceholder: "https://ridgelinedenver-demo.example",
+  domainPlaceholder: "https://ridgeline-ruddy-omega.vercel.app",
 };
 
 export const SERVICES = [
