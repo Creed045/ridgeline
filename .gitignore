@@ -1,0 +1,6 @@
+# Local verification & build artifacts
+review/
+ridgeline-10k-website.zip
+.vercel/
+.DS_Store
+Thumbs.db

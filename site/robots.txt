@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ridgelinedenver-demo.example/sitemap.xml

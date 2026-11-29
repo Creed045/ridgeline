@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ridgelinedenver-demo.example/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/services/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/services/ac-repair/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/services/furnace-install/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/services/water-heater/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/services/drain-cleaning/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/services/leak-detection/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/services/repiping/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/areas/denver/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/areas/aurora/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/areas/lakewood/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/areas/littleton/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/emergency/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/financing/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/plans/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/about/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/reviews/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/gallery/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/blog/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/faq/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/contact/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/privacy/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://ridgelinedenver-demo.example/terms/</loc><changefreq>monthly</changefreq></url>
+</urlset>
