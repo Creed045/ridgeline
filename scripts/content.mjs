@@ -50,7 +50,7 @@ export const SERVICES = [
     priceRange: "Repairs from $195 · New high-efficiency installs $4,900 to $9,600",
     turnaround: "24/7 no-heat dispatch",
     heroImg: "furnace-after.webp",
-    heroAlt: "Newly installed high-efficiency gas furnace with clean white PVC vents and sealed metal plenum",
+    heroAlt: "Modern high-efficiency condensing gas furnace with twin white PVC intake and exhaust vents and galvanized metal plenum",
     summary: "Emergency no-heat furnace repair and properly sized high-efficiency gas furnace replacements built for sub-zero Colorado nights.",
     whatItIs: "Whether your igniter cracked at midnight or a 20-year-old furnace failed a heat-exchanger safety inspection, we repair safely first and perform a real Manual J heat-load calculation whenever replacement makes more sense.",
     signs: [
@@ -78,7 +78,7 @@ export const SERVICES = [
     priceRange: "Repairs from $175 · 40-50 gal tank swap $1,650 to $2,750 · Tankless $3,800+",
     turnaround: "Same-day tank swap",
     heroImg: "wh-after.webp",
-    heroAlt: "New white residential tank water heater in a drain pan with copper and PEX piping and expansion tank",
+    heroAlt: "Newly installed residential gas water heater secured with dual galvanized seismic straps, yellow flex gas connector, and shutoff valve",
     summary: "Same-day gas, electric, and tankless water heater replacements with code-required expansion tank, drain pan, and old-unit haul away.",
     whatItIs: "Colorado's cold winter groundwater and hard mineral deposits wear out standard tanks in 8 to 12 years. We repair thermostats and gas control valves when safe, and perform code-compliant same-day replacements when tanks leak.",
     signs: [
@@ -161,8 +161,8 @@ export const SERVICES = [
     shortTitle: "Whole-Home Repiping",
     priceRange: "Partial repipes from $1,850 · Full home PEX/Copper $5,400 to $12,900",
     turnaround: "2 to 3 day completion",
-    heroImg: "wh-after.webp",
-    heroAlt: "Fresh red and blue PEX supply lines and neat copper manifolds installed in residential basement",
+    heroImg: "plumbing.webp",
+    heroAlt: "Clean residential copper and PEX supply lines with newly installed quarter-turn shutoff valve",
     summary: "Replace aging galvanized steel or pinhole-leaking copper water lines with clean PEX-A or Type L copper, new quarter-turn shutoff valves, and strong water pressure.",
     whatItIs: "Older Denver bungalows and mid-century ranches often still have corroded galvanized iron supply pipes that choke water pressure to a trickle whenever two taps open. We repipe cleanly in 2 to 3 days while keeping water turned back on each evening.",
     signs: [

@@ -363,6 +363,7 @@ function layout({
       <div class="footer-bottom">
         <span>Fictional portfolio demonstration brand for Denver HVAC &amp; Plumbing. Sample phone number and license identifiers shown for layout demonstration.</span>
         <span>Service boundary: 22-mile radius around Denver, CO.</span>
+        <span>Before/after photos: Editor B, brianc, photofarmer (CC BY 2.0, Flickr); Wtshymanski (CC BY-SA 4.0, Wikimedia Commons).</span>
       </div>
     </div>
   </footer>
@@ -647,9 +648,9 @@ function buildHomeBody(variant = "C") {
       <div class="ba-stack">
         <figure class="ba-figure">
           <div class="ba-slider" data-ba-slider>
-            <img class="ba-img" src="assets/wh-before.webp" alt="Corroded leaking old tank water heater on damp basement floor before replacement" width="960" height="720" loading="lazy" />
+            <img class="ba-img" src="assets/wh-before.webp" alt="Leaking residential tank water heater leaning beside a wet brick basement wall with water streaming down the tank" width="960" height="720" loading="lazy" />
             <div class="ba-after-wrap">
-              <img class="ba-img" src="assets/wh-after.webp" alt="Brand new white water heater in drain pan with clean copper and PEX piping and expansion tank" width="960" height="720" loading="lazy" />
+              <img class="ba-img" src="assets/wh-after.webp" alt="Newly installed residential gas water heater secured with dual galvanized seismic straps, yellow flex gas connector, and shutoff valve" width="960" height="720" loading="lazy" />
             </div>
             <span class="ba-label after">After</span>
             <span class="ba-label before">Before</span>
@@ -658,16 +659,16 @@ function buildHomeBody(variant = "C") {
             <input class="ba-range" type="range" min="5" max="95" value="52" aria-label="Compare before and after water heater replacement" />
           </div>
           <figcaption class="ba-caption">
-            <strong>50-Gallon Water Heater Replacement · Wash Park, Denver</strong>
-            <span>Installed same day with drain pan, thermal expansion tank, new brass shutoffs, and clean copper/PEX lines.</span>
+            <strong>Residential Gas Water Heater Replacement · Before &amp; After</strong>
+            <span>From a leaning, actively leaking basement tank to a clean code-compliant gas tank with dual seismic straps, shutoff valve, and new flex gas connector.</span>
           </figcaption>
         </figure>
 
         <figure class="ba-figure">
           <div class="ba-slider" data-ba-slider>
-            <img class="ba-img" src="assets/furnace-before.webp" alt="Old rusted gas furnace with dirty filter, tangled wires, and taped ductwork before retrofit" width="960" height="720" loading="lazy" />
+            <img class="ba-img" src="assets/furnace-before.webp" alt="Aging green basement heating unit with rusted pipes, wire mesh guard, wet concrete floor, and catch bucket" width="960" height="720" loading="lazy" />
             <div class="ba-after-wrap">
-              <img class="ba-img" src="assets/furnace-after.webp" alt="New high-efficiency sealed-combustion gas furnace with dual white PVC venting and neat conduit" width="960" height="720" loading="lazy" />
+              <img class="ba-img" src="assets/furnace-after.webp" alt="Modern high-efficiency condensing gas furnace with twin white PVC intake and exhaust vents, galvanized plenum, and condensate line" width="960" height="720" loading="lazy" />
             </div>
             <span class="ba-label after">After</span>
             <span class="ba-label before">Before</span>
@@ -676,8 +677,8 @@ function buildHomeBody(variant = "C") {
             <input class="ba-range" type="range" min="5" max="95" value="52" aria-label="Compare before and after high-efficiency furnace replacement" />
           </div>
           <figcaption class="ba-caption">
-            <strong>96% AFUE Gas Furnace Retrofit · Green Mountain, Lakewood</strong>
-            <span>Sealed metal plenum, fresh dual-pipe PVC intake/exhaust, armored electrical conduit, passed inspection first visit.</span>
+            <strong>High-Efficiency Condensing Furnace Upgrade · Before &amp; After</strong>
+            <span>From an aging, leaking basement heating unit to a sealed-combustion condensing gas furnace with twin PVC venting, galvanized plenum, and condensate drain.</span>
           </figcaption>
         </figure>
       </div>
@@ -1288,9 +1289,9 @@ function buildAll(winnerVariant = "C") {
           <div class="ba-stack">
             <figure class="ba-figure">
               <div class="ba-slider" data-ba-slider>
-                <img class="ba-img" src="../assets/wh-before.webp" alt="Corroded leaking old tank water heater before replacement" width="960" height="720" />
+                <img class="ba-img" src="../assets/wh-before.webp" alt="Leaking residential tank water heater leaning beside a wet brick basement wall" width="960" height="720" />
                 <div class="ba-after-wrap">
-                  <img class="ba-img" src="../assets/wh-after.webp" alt="New white water heater with clean copper and PEX piping and drain pan" width="960" height="720" />
+                  <img class="ba-img" src="../assets/wh-after.webp" alt="Newly installed residential gas water heater with dual seismic straps and yellow flex gas connector" width="960" height="720" />
                 </div>
                 <span class="ba-label after">After</span>
                 <span class="ba-label before">Before</span>
@@ -1299,16 +1300,16 @@ function buildAll(winnerVariant = "C") {
                 <input class="ba-range" type="range" min="5" max="95" value="52" aria-label="Compare before and after water heater installation" />
               </div>
               <figcaption class="ba-caption">
-                <strong>50-Gallon Gas Water Heater Swap · Wash Park</strong>
-                <span>Replaced leaking 13-year tank with pan, expansion tank, and quarter-turn shutoff valves in 3.5 hours.</span>
+                <strong>Residential Gas Water Heater Swap · Before &amp; After</strong>
+                <span>Replaced leaning, leaking basement tank with a strapped modern gas water heater, shutoff valve, and clean gas hookup.</span>
               </figcaption>
             </figure>
 
             <figure class="ba-figure">
               <div class="ba-slider" data-ba-slider>
-                <img class="ba-img" src="../assets/furnace-before.webp" alt="Old rusted gas furnace with tangled wiring and taped ducts" width="960" height="720" />
+                <img class="ba-img" src="../assets/furnace-before.webp" alt="Aging green basement heating unit with rusted pipes and wet concrete floor" width="960" height="720" />
                 <div class="ba-after-wrap">
-                  <img class="ba-img" src="../assets/furnace-after.webp" alt="New high-efficiency gas furnace with clean white PVC vents and sealed plenum" width="960" height="720" />
+                  <img class="ba-img" src="../assets/furnace-after.webp" alt="Modern condensing gas furnace with twin white PVC vents and galvanized metal plenum" width="960" height="720" />
                 </div>
                 <span class="ba-label after">After</span>
                 <span class="ba-label before">Before</span>
@@ -1317,8 +1318,8 @@ function buildAll(winnerVariant = "C") {
                 <input class="ba-range" type="range" min="5" max="95" value="52" aria-label="Compare before and after furnace replacement" />
               </div>
               <figcaption class="ba-caption">
-                <strong>96% AFUE Furnace Replacement · Lakewood</strong>
-                <span>Sealed sheet-metal transition, fresh two-pipe PVC venting, and neat armored conduit in 6 hours.</span>
+                <strong>High-Efficiency Condensing Furnace Upgrade · Before &amp; After</strong>
+                <span>Upgraded an aging basement heater to a sealed-combustion condensing furnace with dual PVC venting and clean condensate routing.</span>
               </figcaption>
             </figure>
           </div>
