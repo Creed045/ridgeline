@@ -876,4 +876,40 @@
     window.addEventListener("scroll", onDepthScroll, { passive: true });
     updateScrollDepth();
   }
+
+  /* Strict allowlisted live prospect preview (?p=<slug>) */
+  const DENVER_PREVIEWS = Object.create(null);
+  DENVER_PREVIEWS["right-away"] = { full: "Right Away Heating & Cooling", short: "Right Away", sub: "Heating & Cooling", phone: "(720) 646-1962", tel: "tel:+17206461962" };
+  DENVER_PREVIEWS["innovative"] = { full: "Innovative Plumbing & Heating", short: "Innovative", sub: "Plumbing & Heating", phone: "(720) 287-2562", tel: "tel:+17202872562" };
+  DENVER_PREVIEWS["valiant"] = { full: "Valiant Air", short: "Valiant Air", sub: "Heating & Cooling", phone: "(303) 752-6633", tel: "tel:+13037526633" };
+  DENVER_PREVIEWS["lakewood"] = { full: "Lakewood Plumbing & Heating", short: "Lakewood", sub: "Plumbing & Heating", phone: "(303) 233-7007", tel: "tel:+13032337007" };
+  DENVER_PREVIEWS["befort"] = { full: "Befort Plumbing & Heating", short: "Befort", sub: "Plumbing & Heating", phone: "(303) 366-2433", tel: "tel:+13033662433" };
+  DENVER_PREVIEWS["prime"] = { full: "Prime Plumbing & Heating", short: "Prime", sub: "Plumbing & Heating", phone: "(720) 542-8153", tel: "tel:+17205428153" };
+  DENVER_PREVIEWS["kerwin"] = { full: "Kerwin Plumbing & Heating", short: "Kerwin", sub: "Plumbing & Heating", phone: "(303) 466-3581", tel: "tel:+13034663581" };
+  DENVER_PREVIEWS["bill-smith"] = { full: "Bill Smith Plumbing & Heating", short: "Bill Smith", sub: "Plumbing & Heating", phone: "(303) 781-7856", tel: "tel:+13037817856" };
+
+  try {
+    const slug = new URLSearchParams(window.location.search).get("p") || "";
+    if (Object.prototype.hasOwnProperty.call(DENVER_PREVIEWS, slug)) {
+      const cfg = DENVER_PREVIEWS[slug];
+      const bar = document.createElement("div");
+      bar.className = "prospect-preview-bar";
+      bar.textContent = `Custom Mobile Preview Prepared for ${cfg.full} · Tap Any Button to Test`;
+      document.body.insertBefore(bar, document.body.firstChild);
+
+      const bn = document.querySelector(".brand-name");
+      const bs = document.querySelector(".brand-sub");
+      if (bn) bn.textContent = cfg.short;
+      if (bs) bs.textContent = cfg.sub;
+      document.title = `24/7 ${cfg.sub} in Denver | ${cfg.full}`;
+
+      const eb = document.querySelector('[data-track="emergency_banner"]');
+      if (eb) eb.textContent = cfg.phone;
+      const hc = document.querySelector(".header-call-btn span");
+      if (hc) hc.textContent = cfg.phone;
+      document.querySelectorAll('a[href^="tel:"]').forEach((a) => {
+        a.setAttribute("href", cfg.tel);
+      });
+    }
+  } catch (_) {}
 })();

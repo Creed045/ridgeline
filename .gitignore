@@ -1,5 +1,6 @@
-# Local verification & build artifacts
+# Local verification, sales lists & build artifacts
 review/
+sales/
 ridgeline-10k-website.zip
 .vercel/
 .DS_Store

@@ -40,7 +40,11 @@ test("SEO, sticky click-to-call, schema markup, and accessibility landmarks exis
     const html = readFileSync(file, "utf8");
     assert.match(html, /<title>.+<\/title>/, `Missing title in ${file}`);
     assert.match(html, /application\/ld\+json/, `Missing JSON-LD schema in ${file}`);
-    assert.match(html, /href="tel:\+13035550194"/, `Missing click-to-call in ${file}`);
+    if (file.includes("demos")) {
+      assert.match(html, /href="tel:\+1\d{10}"/, `Missing click-to-call in ${file}`);
+    } else {
+      assert.match(html, /href="tel:\+13035550194"/, `Missing click-to-call in ${file}`);
+    }
     assert.match(html, /<main id="main" tabindex="-1">/, `Missing main landmark in ${file}`);
   }
 });

@@ -1937,3 +1937,15 @@ section[id],
 .u-s61 { opacity:0; }
 .u-s62 { opacity:1; }
 .u-s63 { padding:16px;border-radius:10px;background:var(--canvas);border:1px solid var(--border); }
+
+/* Allowlisted live prospect preview banner (?p=<slug>) */
+.prospect-preview-bar {
+  background: #0f766e;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 8px 14px;
+  letter-spacing: 0.01em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
